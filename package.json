@@ -1,0 +1,12 @@
+{
+  "name": "mini-todo-api",
+  "version": "1.0.0",
+  "description": "零依赖 Node.js RESTful TODO API with 中间件引擎",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "npx tsx src/index.ts"
+  },
+  "keywords": ["nodejs", "rest-api", "middleware", "todo"],
+  "license": "MIT"
+}
